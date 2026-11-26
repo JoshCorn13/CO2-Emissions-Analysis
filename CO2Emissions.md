@@ -397,7 +397,7 @@ the following values are based off of 2023 data.
         axis.text.x = element_text(size = 10, angle = 45, hjust = 1, vjust = 1)
       )
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-10-1.png)
+![CO2Emissions_files/figure-markdown_strict/unnamed-chunk-10-1.png](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_15_Countries_By_CO2_Emissions_Per_Capita.png)
 
     rm(Top_15)
 
