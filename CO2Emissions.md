@@ -453,7 +453,7 @@ data.
         axis.text.x = element_text(size = 10, angle = 45, hjust = 1, vjust = 1)
       )
 
-![Top_15_Countries_By_CO2_Emissions](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_15_Countries_By_CO2_Emissions.png)
+![op_15_Countries_By_CO2_Emissions_Per_Capita](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_15_Countries_By_CO2_Emissions_Per_Capita.png)
 
     rm(Top_15)
 
@@ -501,7 +501,7 @@ will pick out any outliers that are present between the two metrics.
         axis.text.x = element_text(size = 10, angle = 45, hjust = 1, vjust = 1)
       )
 
-![China_CO2_Source](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/China_CO2_Source.png)
+![Top_15_Countries_By_CO2_Emissions](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_15_Countries_By_CO2_Emissions.png)
 
     rm(Top_15)
 
