@@ -397,7 +397,7 @@ the following values are based off of 2023 data.
         axis.text.x = element_text(size = 10, angle = 45, hjust = 1, vjust = 1)
       )
 
-![CO2Emissions_files/figure-markdown_strict/unnamed-chunk-10-1.png](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_15_Countries_By_CO2_Emissions_Per_Capita.png)
+![Top_15_Countries_By_CO2_Production](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_15_Countries_By_CO2_Production.png)
 
     rm(Top_15)
 
@@ -453,7 +453,7 @@ data.
         axis.text.x = element_text(size = 10, angle = 45, hjust = 1, vjust = 1)
       )
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-11-1.png)
+![Top_15_Countries_By_CO2_Emissions](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_15_Countries_By_CO2_Emissions.png)
 
     rm(Top_15)
 
@@ -501,7 +501,7 @@ will pick out any outliers that are present between the two metrics.
         axis.text.x = element_text(size = 10, angle = 45, hjust = 1, vjust = 1)
       )
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-12-1.png)
+![China_CO2_Source](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/China_CO2_Source.png)
 
     rm(Top_15)
 
@@ -582,7 +582,7 @@ The United States, China and India.
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-13-1.png)
+![Top_15_Countries_By_GDP](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_15_Countries_By_GDP.png)
 
     Top_15 <- CO2_GDP%>%
       filter (year >= 2000)%>%
@@ -614,7 +614,7 @@ The United States, China and India.
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-14-1.png)
+![Top_4-15_Countries_By_GDP](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_4-15_Countries_By_GDP.png)
 
     rm(Timeline, Top_15)
 
@@ -655,7 +655,7 @@ majority of top producers are experiencing.
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-15-1.png)
+![Top_7-15_Countries_By_GDP](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_7-15_Countries_By_GDP.png)
 
     rm(Timeline, Top_15)
 
@@ -709,7 +709,7 @@ the actual CO2 production values over time?
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-16-1.png)
+![US_GDP_VS_CO2](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/US_GDP_VS_CO2.png)
 
     rm(Timeline, Top_15)
 
@@ -747,7 +747,7 @@ the CO2 production has been slowly decreasing over the years.
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-17-1.png)
+![China_GDP_VS_CO2](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/China_GDP_VS_CO2.png))
 
     rm(Timeline, Top_15)
 
@@ -786,7 +786,7 @@ and the CO2 production begins to stabilize and plateau.
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-18-1.png)
+![India_GDP_VS_CO2](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/India_GDP_VS_CO2.png)
 
     rm(Timeline, Top_15)
 
@@ -882,7 +882,7 @@ usage between other sources listed within a given country.
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-19-1.png)
+![US_CO2_Source](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/US_CO2_Source.png)
 
     rm(US_Source)
 
@@ -927,7 +927,7 @@ individuals nearly as often.
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-20-1.png)
+![China_CO2_Source](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/China_CO2_Source.png)
 
     rm(China_Source)
 
@@ -965,7 +965,7 @@ energy is available, the use of coal increases steadily in the data.
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-21-1.png)
+![India_CO2_Source](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/India_CO2_Source.png)
 
     rm(India_Source)
 
@@ -1008,7 +1008,7 @@ reasonable to conclude that coal is the main source of CO2 emissions.
       theme_minimal() +
       theme(axis.text.x = element_text(angle = 45, hjust = 1))
 
-![](CO2Emissions_files/figure-markdown_strict/unnamed-chunk-22-1.png)
+![Top_3_Coal_Source](https://github.com/JoshCorn13/CO2-Emissions-Analysis/blob/main/Top_3_Coal_Source.png)
 
     rm(Coal_Source, Top_3)
 
